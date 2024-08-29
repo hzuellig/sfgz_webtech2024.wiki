@@ -177,7 +177,10 @@ Im Überblick:
 * Spiel, um Flexbox zu üben: https://flexboxfroggy.com
 
 
-## Verschachteltes Layout mit Flexbox
+## Uebung: Verschachteltes Layout mit Flexbox
 
 <img src="images/mondrian_ausschnitt.png" width="500"/><br/>
-Ausschnitt aus einem Bild von Piet Mondrian. Wir missbrauchen diesen Ausschnitt kurz als Vorlage für ein Layout, das Elemente sowohl in der vertikalen als auch horizontalen Richtung angeordnet hat. 
+Ausschnitt aus einem Bild von Piet Mondrian. Wir missbrauchen diesen Ausschnitt kurz als Vorlage für ein Layout, das Elemente sowohl in der vertikalen als auch horizontalen Richtung angeordnet hat. <br/>
+
+Dafür musst du wissen, dass ein Kindelement, das in einem Container liegt, der `display:flex` zugewiesen hat, selber auch wieder die Property `display:flex` haben kann und Kinder haben kann. Und so weiter, die Tiefe spielt keine Rolle.
+
