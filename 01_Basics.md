@@ -145,8 +145,8 @@ Einem HTML-Tag kann immer auch eine ID zugewiesen werden. Die ID wird in der HTM
 ```
 
 
-Repetition auf Khan Academy: https://de.khanacademy.org/computing/computer-programming/html-css/intro-to-css/pt/css-basics
-
+* Repetition auf Khan Academy: https://de.khanacademy.org/computing/computer-programming/html-css/intro-to-css/pt/css-basics
+* <a href="pdf/praesentation_css_selector.pdf">PDF Slides</a>
 
 ### Wo wird das CSS eingebunden?
 *Variante direkt im head* <br/>

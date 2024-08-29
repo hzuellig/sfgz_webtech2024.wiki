@@ -12,3 +12,12 @@
 
 ## Tutorials
 * https://de.khanacademy.org/computing/computer-programming/html-css 
+
+
+## Tag1
+* Basics zu HTML und CSS
+* Fonts und Masseinheiten
+* Elemente gruppieren und Document Flow 
+
+## Tag2
+* Layout: Box Model und Flexbox
