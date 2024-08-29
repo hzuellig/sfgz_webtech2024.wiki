@@ -15,9 +15,9 @@
 
 
 ## Tag1
-* Basics zu HTML und CSS
-* Fonts und Masseinheiten
-* Elemente gruppieren und Document Flow 
+* <a href="https://github.com/hzuellig/sfgz_webtech2024/wiki/01_Basics">Basics zu HTML und CSS</a>
+* <a href="https://github.com/hzuellig/sfgz_webtech2024/wiki/01_Fonts_Units">Fonts und Masseinheiten</a>
+* <a href="https://github.com/hzuellig/sfgz_webtech2024/wiki/01_Document_Flow">Elemente gruppieren und Document Flow </a>
 
 ## Tag2
-* Layout: Box Model und Flexbox
+* <a href="https://github.com/hzuellig/sfgz_webtech2024/wiki/02_Layout">Layout: Box Model und Flexbox</a>
