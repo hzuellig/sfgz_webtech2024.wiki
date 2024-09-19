@@ -1,6 +1,5 @@
 
 # CSS Transform
-* https://ida2021-staging.netlify.app/sira_trinkler/def/03-transform
 
 Der CSS-Datentyp `<transform-function>` stellt eine Transformation dar, die das Aussehen eines Elements beeinflusst. Transformationsfunktionen können ein Element im 2D- oder 3D-Raum drehen, in der Größe verändern, verzerren oder verschieben. Er wird in der Eigenschaft `transform` verwendet.<br/> 
 
@@ -11,7 +10,7 @@ Der CSS-Datentyp `<transform-function>` stellt eine Transformation dar, die das 
 ```
 
 Wir werden nun die 2D Transformationen einzeln anschauen. 
-Erstelle einen Folder tag6 und darin ueb1-transform.html
+Erstelle einen Folder tag5 und darin ueb1-transform.html
 Mach ein Beispiel pro Transformation. Dazu kannst du pro Beispiel jeweils diese Grundstruktur übernehmen.
 
 ```html
@@ -55,7 +54,7 @@ Mach ein Beispiel pro Transformation. Dazu kannst du pro Beispiel jeweils diese 
 Die CSS-Funktion `translate()` positioniert ein Element in horizontaler und/oder vertikaler Richtung neu.<br/> 
 
 ```css
-/* Ein einziger <length-percentage> Wert gilt für beide Achsen
+/* Ein einziger <length-percentage> Wert gilt für die x-Achse
 */
 transform: translate(200px);
 transform: translate(50%);
@@ -135,6 +134,11 @@ Bei der falschen Schreibweise oben würde bloss rotate ausgeführt, weil die Ang
   transform:scale(0.8) rotate(45deg);
 ```
 
+## 3D Transformationen
+Tutorial: https://3dtransforms.desandro.com/
+
+*** 
+
 Alle im Überblick: https://developer.mozilla.org/en-US/docs/Web/CSS/transform 
 
 
@@ -168,3 +172,6 @@ Todo: Probiere sie, mit Transformationen unterschiedlich zu verschieben.
             grid-row: 1 / 2;
         }
 ```
+
+
+
