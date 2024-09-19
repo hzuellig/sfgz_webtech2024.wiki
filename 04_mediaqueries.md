@@ -12,7 +12,6 @@ Er schrieb im Jahr 2010 einen Artikel auf Alistapart mit dem Titel «Responsive 
 Die Konzepte, die in diesem Artikel formuliert wurden – media queries und darauf basierend CSS Angaben für gewisse Gerätebreiten – sind heute noch gültig.<br/>
 Responsiveness wurde immer wichtiger, heute kommt oft der grösste Teil des Traffics von Besuchern mit mobilen Geräten. 2015 begann Google Websites zu degradieren, die nicht responsiv sind.<br/>
 
-## Breakpoints und Fluidität des Layouts
 ### Fluidität
 Fluidität bedeutet, das Layout so zu bauen, dass die Elemente sich dem Browserfenster anpassen können, wenn man das Fenster vergrössert/verkleinert oder das Device dreht. Konzepte dazu sind: Angaben in Prozent oder Viewport Width/Height (vw,vh) zu machen und/oder auf Flexbox mit seinen Properties `flex-wrap` oder `flex-shrink`, `flex-grow`, `flex-basis` zu setzen.
 
@@ -28,7 +27,25 @@ Grid
 * fr (für Fraction)
 
 
+### Media Queries 
+Was sind Media Queries? Ganz grundsätzlich: mithilfe von Medienabfragen können Sie CSS-Stile abhängig vom Medientyp eines Geräts (z. B. Druck oder Bildschirm) oder von anderen Merkmalen oder Eigenschaften wie Bildschirmauflösung oder -ausrichtung, Seitenverhältnis, Breite oder Höhe des Browser-Viewports, Benutzerpräferenzen (z. B. reduzierte Bewegungen), Datenverbrauch oder Transparenz anwenden.
+<br/>
+Auf cssmediaqueries findest du eine Auflistung vieler Queries. Du siehst auch gleich, welche für dein Ausgabemedium greifen würden, vergleiche die unterstützten Queries mal auf zwei verschiedenen Devices (Bsp. Desktop und Mobile): http://cssmediaqueries.com/overview.html<br/>
+So kann für das Druckmedium ein eigenes CSS definiert werden, zum Beispiel:
 
+```css
+body {
+    background-color: blue;
+    color:white;
+  }
+@media print {
+  body {
+   background-color: white;
+   color:black;
+  }
+}
+
+```
 ### Breakpoints
 «Breakpoints» sind Grenzen, an denen sich das Layout ändert. Meistens werden diese Grenzen
 in Abhängigkeit von der Device Breite definiert. Ihr seht in Mockups oft drei Devices; Desktop, Tablet hoch und Mobile. Die Breakpoints, die sich eingebürgert haben sind:
@@ -43,8 +60,7 @@ Wenn ihr im Chrome auf die Developer Tools umschaltet, könnt ihr einzelne vorei
 
 
 
-### Media Queries 
-Was sind Media Queries? Breakpoints werden über Media Queries realisiert: innerhalb einer Media Query kann CSS definiert werden, das bloss dann gilt, wenn die Bedingungen der Query erfüllt sind. Ein Beispiel:
+Breakpoints werden über Media Queries realisiert: innerhalb einer Media Query kann CSS definiert werden, das bloss dann gilt, wenn die Bedingungen der Query erfüllt sind. Ein Beispiel:
 ```css
 body {
     background-color: black;
@@ -58,6 +74,9 @@ body {
 Der background ist auf grossen Screens schwarz (erste Anweisung ohne Media Query). Auf einem kleinen Screen (bis zu einer Breite von 600px) ist der Background hellblau.
 <br/>
 Auf cssmediaqueries findest du eine Auflistung vieler Queries. Du siehst auch gleich, welche für dein Ausgabemedium greifen würden, vergleiche die unterstützten Queries mal auf zwei verschiedenen Devices (Bsp. Desktop und Mobile): http://cssmediaqueries.com/overview.html<br/>
+
+
+
 
 Wo soll man Breakpoints setzen/testen?<br/>
 Als 'Daumenregel' könnt ihr diese Breakpoints berücksichtigen, sie entsprechen denen, die CSS Frameworks (z.Bsp. Tailwind) benutzen. Tailwind folgt der Devise mobile first, das bedeutet die default Stiles ohne Bedingung treffen für Mobiles zu. Schritt für Schritt werden über Media Queries Angaben gemacht, die für breitere Devices zutreffen. <br/>

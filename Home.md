@@ -27,3 +27,5 @@
 * <a href="https://github.com/hzuellig/sfgz_webtech2024/wiki/02_Grid">Layout: Grid</a>
 
 ## Tag 4
+* <a href="https://github.com/hzuellig/sfgz_webtech2024/wiki/04_mediaqueries">Responsiveness: Mediaqueries und Breakpoints</a>
+* <a href="https://github.com/hzuellig/sfgz_webtech2024/wiki/04_GitGithub">Zusammenarbeit, Publishing: Git, GitHub</a>
