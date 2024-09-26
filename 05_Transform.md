@@ -142,10 +142,20 @@ Tutorial: https://3dtransforms.desandro.com/
 Alle im Überblick: https://developer.mozilla.org/en-US/docs/Web/CSS/transform 
 
 
+
 ## Übung 
+
+1. Zur Repetition: Arbeitet euch durch die 4 Übungen hier 
+https://www.w3schools.com/css/exercise.asp?filename=exercise_css3_2dtransforms1
+<br/><br/>
+2. Setze mal die drei `S` auf diesem Plakat, indem du zuerst alle an dieselbe Position bringst (wie oben) und dann zwei davon verschiebst. 
+Den Effekt der Farbmischungen bekommst du übrigens über `mix-blend-mode`, https://developer.mozilla.org/en-US/docs/Web/CSS/mix-blend-mode 
+
+
+
 <img src="images/smiths.gif" width="300"/><br/>
 Anfang: alle drei S in einem Grid exakt übereinander platzieren. 
-Todo: Probiere sie, mit Transformationen unterschiedlich zu verschieben.
+Todo: Probiere sie, mit Transformationen unterschiedlich zu verschieben. 
 ```html
 <div class="group">
             <div class="child  ">
@@ -170,6 +180,7 @@ Todo: Probiere sie, mit Transformationen unterschiedlich zu verschieben.
  .child {
             grid-column: 1 / 2;
             grid-row: 1 / 2;
+            mix-blend-mode: multiply;
         }
 ```
 
