@@ -72,7 +72,6 @@ top: 200px;
 left: 0px;
 ```
 
-Verändere die Funktion:
 ```js
 let n = 0; /*schlüsselwort let und variablenname. zuweisung des werts von rechts nach links */
 function buttonPressed() {
@@ -214,7 +213,12 @@ https://www.w3schools.com/jsref/dom_obj_event.asp
 
 ***
 
+
 # Material für Selbststudium freiwillig
+
+## Mouse Follower bauen 
+https://codepen.io/Nandugokul-K-N/pen/MWLxWoV
+
 ## Eine Animation starten, wenn ein Element im Viewport erscheint 
 ### Intersection Observer, ein Beispiel 
 
