@@ -37,3 +37,9 @@
 * <a href="https://github.com/hzuellig/sfgz_webtech2024/wiki/05_Transform">Transformationen</a>
 * <a href="https://github.com/hzuellig/sfgz_webtech2024/wiki/06_Transition">Transition</a>
 * <a href="https://github.com/hzuellig/sfgz_webtech2024/wiki/06_Animations">Animation</a>
+
+## Tag 7
+* <a href="https://github.com/hzuellig/sfgz_webtech2024/wiki/07_JavaScript">JavaScript Einblick</a>
+
+## Tag 8
+* <a href="https://github.com/hzuellig/sfgz_webtech2024/wiki/08_PraesentationAbgabe">Informationen zur Präsentation und Abgabe</a>

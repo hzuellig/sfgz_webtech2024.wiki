@@ -66,6 +66,3 @@ etwas für die Aufgabe getan. (mindestens 10 Sachen aufschreiben) <br/>
 <br/>
 
 
-## Link zur Evaluation
-
-* https://forms.office.com/e/KWhhujYY46?origin=lprLink 

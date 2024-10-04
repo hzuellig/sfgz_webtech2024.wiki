@@ -2,7 +2,9 @@
 # JavaScript
 JavaScript ist die dritte der drei Grund Webtechnologien: HTML, CSS und JS und JavaScript hat eine eigene Syntax. Ähnlich wie CSS kann auch JavaScript direkt im `.html` Dokument eingebunden oder als externes File dazugeladen werden.
 
-
+### Funktionen von JavaScript 
+JavaScript kann beispielsweise auf Ereignisse im Browser reagieren, die Darstellung der Seite verändern, eine CSS Animation starten, stoppen, Daten von einem Server laden, an einen Server schicken usw. <br/><br/>
+In diesem Dokument findest du Beispiele zu Ereignissen und Veränderungen der Seite.
 
 # JavaScript im HTML einbinden
 Zwei Möglichkeiten (analog CSS): <br/>
@@ -21,19 +23,21 @@ directory_name/
         - js/
             - scripts.js
 ```
+```html
+<script src="assets/js/script.js"></script>
+```
 Im script.js. Mit dem Befehl console.log() kannst du in der Konsole etwas ausgeben lassen, Bsp. einen Wert von einer Variable. 
 ```js
 console.log('hallo von extern')
 ```
 Im head oder bevor der Body schliesst, einbinden. Wichtig, wenn du auf Elemente im DOM zugreifst, dann musst du das JavaScript einbinden, bevor der Body schliesst, nicht im head. Das DOM ist dort noch nicht fertig geladen. 
 
-```html
-<script src="assets/js/script.js"></script>
-```
 
-# HTML Events 
+
+
+## Ereignisse HTML Events 
 Was ist ein HTML Event?
-HTML bietet die Möglichkeit, durch Ereignisse (Events) Aktionen im Browser auszulösen, z. B. ein JavaScript zu starten, wenn ein Benutzer auf ein Element klickt. Im Beispiel oben wird auf das `onclick` Event JavaScript aufgerufen. <br/>
+HTML bietet die Möglichkeit, durch Ereignisse (Events) Aktionen im Browser auszulösen, z. B. ein JavaScript zu starten, wenn ein Benutzer auf ein Element klickt. Im Beispiel unten wird auf das `onclick` Event JavaScript aufgerufen. <br/>
 Weitere Events: <br/>
 `onresize` Wenn man das Browserfenster vergrössert oder verkleinert<br/>
 `onload` Wenn die ganze Page gelanden ist<br/>
@@ -46,14 +50,17 @@ https://www.w3schools.com/tags/ref_eventattributes.asp
 Innerhalb der Hochkommas von `onclick=""` wird JavaScript erwartet.
 
 
-# DOM (Document Object Model)
+## Darstellung ändern DOM (Document Object Model)
 DOM, was ist das? <br/>
-Eine Schnittstelle, über die JavaScript alle Elemente eines HTML Dokuments verändern kann. Das DOM ist eine Abbildung des ganzen HTML Baums mit allen Knoten für JS. Anders gesagt, eine `.html` Seite liefert JavaScript eine Abbildung ihrer Elemente, Stile und Zustands der Elemente. JavaScript kann diese Informationen lesen, aber über die Schnittstelle auch Elemente verändern, hinzufügen, etc. <br/>
+Eine Schnittstelle, über die JavaScript alle Elemente eines HTML Dokuments verändern kann. Das DOM ist eine Abbildung des ganzen HTML Baums mit allen Knoten für JS. Jeder sogenannten 'Knoten' und jedes Attribut kann über JS angesprochen und verändert werden. Anders gesagt, eine `.html` Seite liefert JavaScript eine Abbildung ihrer Elemente, Stile und Zustands der Elemente. JavaScript kann diese Informationen lesen, aber über die Schnittstelle auch Elemente verändern, hinzufügen, etc. Der Zugriff geschieht über die `document` Variable.<br/>
 https://www.w3schools.com/js/js_htmldom.asp<br/><br/>
 Noch etwas tiefer: https://eloquentjavascript.net/14_dom.html<br/>
 
+<img src="images/pic_htmltree.gif" width="500"/><br/>
+Quelle: https://www.w3schools.com/js/js_htmldom.asp<br/>
 
-## Ein Beispiel
+
+### Ein Beispiel
 Mit JavaScript Attribute eines Elements verändern:
 Erstelle im HTML ein Element mit der ID #element und style es über CSS. Positioniere es absolut.
 ```html
@@ -104,9 +111,7 @@ function neuesElement() {
 
 Wir werden nun einen CSS Stil über JavaScript (JS) verändern. 
 Dazu müssen wir per JS das gewünschte Element ansprechen. Für diesen Zweck gibt es das DOM -> Document Object Model. <br/>
-<img src="images/pic_htmltree.gif" width="500"/><br/>
-Quelle: https://www.w3schools.com/js/js_htmldom.asp<br/>
-Jeder sogenannten 'Knoten' und jedes Attribut kann über JS angesprochen und verändert werden.
+
 Ein Beispiel, wir setzen einen CSS Stil per JS. Erstelle im HTML ein Element mit der ID `kreis` und gib ihm ein paar CSS Stile.
 
 ## Ein drittes Beispiel
@@ -128,6 +133,8 @@ Nun greifen wir über das DOM auf das Element kreis zu und verändern das CSS At
    function changeProperties(){
       let kreis = document.getElementbyId('kreis');/* Zugriff auf das Element kreis */
       kreis.style.backgroundColor = "red";/* Verändern des CSS Attributs */
+      /*todo
+      Probiere mal, andere CSS Properties zu verändern*/
    }
     
 </script>
